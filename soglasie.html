@@ -10,44 +10,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --gold:#E8C77E; --ivory:#F3E9D8; --muted:#CDBFA8; --line:rgba(232,199,126,.28);
-  --display:"Cormorant Garamond","Times New Roman",serif; --body:"Montserrat","Helvetica Neue",Arial,sans-serif;
-}
+:root{--ink:#1F1A16;--ink2:#3A332D;--muted:#6E655C;--line:#E4DED6;--accent:#8A6524;
+  --display:"Cormorant Garamond","Times New Roman",serif; --body:"Montserrat","Helvetica Neue",Arial,sans-serif;}
 *{box-sizing:border-box}
-body{margin:0;color:var(--ivory);font:400 16px/1.75 var(--body);-webkit-font-smoothing:antialiased;background:#120C08}
-.bgimg{position:fixed;inset:0;z-index:-2;background:#120C08 url(img/bg.jpg) center/cover no-repeat}
-.veil{position:fixed;inset:0;z-index:-1;background:rgba(14,9,5,.66)}
-.top{border-bottom:1px solid var(--line);background:rgba(14,9,5,.88)}
+body{margin:0;color:var(--ink);font:400 16px/1.75 var(--body);-webkit-font-smoothing:antialiased;background:#F4F2EF}
+.top{border-bottom:1px solid var(--line);background:#fff}
 .top .wrap{display:flex;align-items:center;height:56px}
-.logo{font:600 21px/1 var(--display);color:var(--gold);text-decoration:none}
+.logo{font:600 21px/1 var(--display);color:var(--ink);text-decoration:none}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-main{padding:40px 0 56px}
-.card{background:rgba(16,10,6,.80);border:1px solid var(--line);border-radius:8px;padding:48px 56px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-h1{font:600 clamp(30px,4.4vw,44px)/1.1 var(--display);color:var(--gold);margin:8px 0 18px}
-.lead{font-size:17px;color:var(--ivory)}
+main{padding:36px 0 48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:48px 56px;box-shadow:0 2px 14px rgba(0,0,0,.05)}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+h1{font:600 clamp(30px,4.4vw,42px)/1.1 var(--display);color:var(--ink);margin:8px 0 18px}
+.lead{font-size:17px;color:var(--ink)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px;margin-top:10px}
 section{padding-top:22px}
 section.full{grid-column:1/-1}
-h2{font:600 23px/1.2 var(--display);color:var(--gold);margin:0 0 6px}
-p{margin:0;color:var(--ivory)}
+h2{font:600 22px/1.2 var(--display);color:var(--ink);margin:0 0 6px}
+p{margin:0;color:var(--ink2)}
 p + p{margin-top:8px}
-ul{margin:6px 0 0;padding-left:20px}
+ul{margin:6px 0 0;padding-left:20px;color:var(--ink2)}
 li{margin:3px 0}
-a{color:var(--gold)}
+a{color:var(--accent)}
 .note{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-footer{padding:0 0 34px;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:860px){.grid{grid-template-columns:1fr}.card{padding:30px 22px}main{padding:24px 0 40px}body{font-size:15px}.lead{font-size:15.5px}.wrap{padding:0 14px}}
+footer{padding:0 0 30px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.card{padding:28px 20px}main{padding:20px 0 36px}body{font-size:15px}.lead{font-size:15.5px}.wrap{padding:0 12px}}
 </style>
 </head>
 <body>
-<div class="bgimg" aria-hidden="true"></div><div class="veil" aria-hidden="true"></div>
 <header class="top"><div class="wrap"><a class="logo" href="https://mariapantazeva.github.io/">Мария Пантазьева</a></div></header>
 <main><div class="wrap"><article class="card">
 <div class="eyebrow">Анкета на консультацию</div>
 <h1>Согласие на обработку персональных данных</h1>
-<p class="lead">Отмечая пункт «Даю согласие» в анкете, я добровольно, осознанно и однозначно соглашаюсь на обработку моих персональных данных на условиях, изложенных ниже. Обработка осуществляется в соответствии с Общим регламентом ЕС по защите данных (GDPR).</p>
+<p class="lead">Отмечая пункт «Даю согласие» в анкете, я добровольно, осознанно и однозначно соглашаюсь на обработку моих персональных данных на условиях, изложенных ниже.</p>
 
 <div class="grid">
 <section>
@@ -73,13 +68,13 @@ footer{padding:0 0 34px;color:var(--muted);font-size:13px;text-align:center}
 </section>
 
 <section>
-<h2>4. Правовое основание</h2>
-<p>Моё согласие (ст. 6, ч. 1, п. «a» GDPR). Если я по своему желанию сообщаю в анкете сведения особого характера, например о здоровье, я даю на их обработку явное согласие (ст. 9, ч. 2, п. «a» GDPR) исключительно в целях консультации.</p>
+<h2>4. Основание</h2>
+<p>Моё добровольное согласие. Если я по своему желанию сообщаю в анкете сведения личного характера, например о здоровье, я соглашаюсь и на их обработку исключительно в целях консультации.</p>
 </section>
 
 <section>
 <h2>5. Хранение и передача</h2>
-<p>Анкета и ответы хранятся в сервисах Google (Google Формы, Google Таблицы), которые выступают техническим обработчиком данных. Google может обрабатывать данные за пределами ЕС на основании стандартных договорных условий, одобренных Европейской комиссией.</p>
+<p>Анкета и ответы хранятся в сервисах Google (Google Формы, Google Таблицы), которые выступают техническим обработчиком данных.</p>
 <p>Иным третьим лицам данные не передаются и не продаются.</p>
 </section>
 
@@ -111,7 +106,7 @@ footer{padding:0 0 34px;color:var(--muted);font-size:13px;text-align:center}
 </section>
 </div>
 
-<p class="note">Редакция от 1 декабря 2026 года. После прочтения вернитесь в анкету: она осталась открытой в соседней вкладке.</p>
+<p class="note">После прочтения вернитесь в анкету: она осталась открытой в соседней вкладке.</p>
 </article></div></main>
 <footer>© Мария Пантазьева · Консультации по Бацзы</footer>
 </body>
