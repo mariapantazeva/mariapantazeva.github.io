@@ -11,28 +11,28 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --gold:#E8C77E; --ivory:#F3E9D8; --muted:#CDBFA8; --line:rgba(232,199,126,.28);
+  --gold:#E8C77E; --ink:#2B1E14; --ink2:#5A4632; --accent:#8A6524; --paper:#F7F0E4; --line:#E2D3B8;
   --display:"Cormorant Garamond","Times New Roman",serif; --body:"Montserrat","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-body{margin:0;color:var(--ivory);font:400 15px/1.7 var(--body);-webkit-font-smoothing:antialiased;background:#120C08}
+body{margin:0;color:var(--ink);font:400 17px/1.75 var(--body);-webkit-font-smoothing:antialiased;background:#120C08}
 .bgimg{position:fixed;inset:0;z-index:-2;background:#120C08 url(img/bg.jpg) center/cover no-repeat}
-.veil{position:fixed;inset:0;z-index:-1;background:rgba(14,9,5,.62)}
-.top{border-bottom:1px solid var(--line);background:rgba(14,9,5,.85)}
+.veil{position:fixed;inset:0;z-index:-1;background:rgba(14,9,5,.72)}
+.top{border-bottom:1px solid rgba(232,199,126,.28);background:rgba(14,9,5,.9)}
 .top .wrap{display:flex;align-items:center;height:56px}
 .logo{font:600 21px/1 var(--display);color:var(--gold);text-decoration:none}
-.wrap{max-width:720px;margin:0 auto;padding:0 20px}
-main{padding:40px 0 56px}
-.card{background:rgba(16,10,6,.72);border:1px solid var(--line);border-radius:8px;padding:36px 34px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
-h1{font:600 clamp(28px,5vw,38px)/1.12 var(--display);color:var(--gold);margin:8px 0 18px}
-h2{font:600 21px/1.2 var(--display);color:var(--gold);margin:26px 0 6px}
-p{margin:0;color:var(--ivory)}
-.lead{color:var(--ivory)}
-a{color:var(--gold)}
-.note{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-footer{padding:0 0 34px;color:var(--muted);font-size:13px;text-align:center}
-@media(max-width:600px){.card{padding:26px 20px}main{padding:24px 0 40px}body{font-size:14.5px}}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+main{padding:44px 0 56px}
+.card{background:var(--paper);border-radius:10px;padding:52px 60px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+h1{font:600 clamp(30px,4.6vw,42px)/1.12 var(--display);color:var(--ink);margin:10px 0 22px}
+h2{font:600 24px/1.2 var(--display);color:var(--accent);margin:30px 0 6px}
+p{margin:0;color:var(--ink2)}
+.lead{color:var(--ink)}
+a{color:var(--accent)}
+.note{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+footer{padding:0 0 34px;color:#CDBFA8;font-size:13px;text-align:center}
+@media(max-width:600px){.card{padding:30px 22px}main{padding:24px 0 40px}body{font-size:15.5px}h2{font-size:22px}}
 </style>
 </head>
 <body>
