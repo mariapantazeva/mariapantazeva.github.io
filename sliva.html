@@ -73,7 +73,7 @@ p{margin:0}
 .rate button[aria-pressed="true"] b,.rate button[aria-pressed="true"] span{color:#1B1008}
 #word{width:100%;font:500 22px/1.2 var(--display);text-align:center;color:var(--ivory);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:4px;padding:14px 10px;min-width:0}
 #word::placeholder{color:rgba(243,233,216,.35)}
-.saved{min-height:22px;text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+.saved{min-height:22px;text-align:center;font-size:15px;color:var(--gold);margin-top:10px}
 </style>
 <div id="day-body"></div>
 </section>
@@ -188,9 +188,10 @@ function renderDay(){
  }
  b.innerHTML=head+'<div class="eyebrow q">Сколько сегодня было сил</div><div class="rate" role="group" aria-label="Оценка дня от 1 до 5">'+
   [1,2,3,4,5].map(function(v){return '<button type="button" data-v="'+v+'" aria-pressed="'+(e.e===v)+'"><b>'+v+'</b><span>'+LAB[v]+'</span></button>'}).join("")+
-  '</div><label class="eyebrow q" for="word">За что говоришь спасибо</label><input id="word" type="text" maxlength="40" autocomplete="off" placeholder="Одно слово или короткая фраза" value="'+esc(e.w||"")+'"><div class="saved" id="saved"></div>';
+  '</div><label class="eyebrow q" for="word">За что говоришь спасибо</label><input id="word" type="text" maxlength="40" autocomplete="off" placeholder="Одно слово или короткая фраза" value="'+esc(e.w||"")+'"><div class="saved" id="saved"></div><button class="btn" id="done" type="button">Готово, показать лепесток</button><p class="lead2" style="text-align:center;margin-top:12px">Записи сохраняются сами. Завтра вечером откроется следующий лепесток.</p>';
  var btns=b.querySelectorAll(".rate button");
  for(var k=0;k<btns.length;k++){btns[k].onclick=function(){var v=+this.getAttribute("data-v");var c=store.days[i]||{};c.e=(c.e===v)?0:v;c.t=Date.now();if(!c.e&&!c.w)delete store.days[i];else store.days[i]=c;var ok=save();renderDay();mark(ok);renderFlower();renderRes()}}
+ var dn=$("done");if(dn)dn.onclick=function(){if(document.activeElement)document.activeElement.blur();$("flower").scrollIntoView({behavior:"smooth",block:"start"})};
  var w=$("word"),tm;
  function commit(){var c=store.days[i]||{};c.w=w.value.trim();c.t=Date.now();if(!c.e&&!c.w)delete store.days[i];else store.days[i]=c;mark(save());renderFlower();renderRes()}
  w.oninput=function(){clearTimeout(tm);tm=setTimeout(commit,300)};
