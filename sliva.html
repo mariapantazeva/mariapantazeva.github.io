@@ -217,7 +217,7 @@ function renderFlower(){
  }
  s.innerHTML=h+ring+tx;
  var ps=s.querySelectorAll(".pet");
- for(var q=0;q<ps.length;q++){(function(g){var go=function(){sel=+g.getAttribute("data-i");renderDay();renderFlower();$("top").scrollIntoView({behavior:"smooth",block:"start"})};g.onclick=go;g.onkeydown=function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();go()}}})(ps[q])}
+ for(var q=0;q<ps.length;q++){(function(g){var go=function(){sel=+g.getAttribute("data-i");renderDay();renderFlower();$("day-body").scrollIntoView({behavior:"smooth",block:"start"})};g.onclick=go;g.onkeydown=function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();go()}}})(ps[q])}
 }
 
 function stats(){
